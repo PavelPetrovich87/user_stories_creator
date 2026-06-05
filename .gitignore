@@ -11,3 +11,13 @@ build/
 coverage/
 .DS_Store
 bun.lockb
+
+# Agent skills & local tool configs
+.agent/
+.agents/
+.augment/
+.claude/
+.kilocode/
+.qwen/
+.roo/
+skills-lock.json
