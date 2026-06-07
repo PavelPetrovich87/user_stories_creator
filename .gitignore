@@ -21,3 +21,10 @@ bun.lockb
 .qwen/
 .roo/
 skills-lock.json
+.kilo/skills/drizzle-best-practices
+.kilo/skills/nestjs-best-practices
+.kilo/skills/react-vite-best-practices
+.kilo/skills/supabase-postgres-best-practices
+.kilo/skills/vercel-ai-sdk-expert
+.kilo/skills/webapp-testing
+.kilo/skills/websocket-realtime-builder
